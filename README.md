@@ -6,6 +6,8 @@
 
 <p align="center">Random stuff I build, made for fun. If it breaks, blame harry.</p>
 
+<p align="center"><a href="https://x.com/allblameharry">𝕏 @allblameharry</a></p>
+
 ## Things
 
 | | |
